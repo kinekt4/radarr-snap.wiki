@@ -8,7 +8,9 @@ https://github.com/albertodonato/sonarr-snap
 
 ## Installation
 
-**Note**: Not yet published to the [Snap Store](https://snapcraft.io/store)
+**Note**: This snap has not been published to the [Snapcraft Snap Store](https://snapcraft.io/store) yet.
+
+Therefore, the following will not work yet.
 
 ```bash
     sudo snap install radarr
