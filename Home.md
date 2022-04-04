@@ -2,9 +2,13 @@ Welcome to the radarr-snap wiki!
 
 This is a snap for [Radarr](https://radarr.video), a movie collection manager for Usenet and BitTorrent users.
 
+It is based on a project by Alberto Donato for the [Sonarr](https://radarr.video) Smart PVR:
+
+https://github.com/albertodonato/sonarr-snap
+
 ## Installation
 
-**Note**: Not yet published to the `Snap Store`
+**Note**: Not yet published to the [Snap Store](https://snapcraft.io/store)
 
 ```bash
     sudo snap install radarr
