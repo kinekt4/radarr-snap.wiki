@@ -4,7 +4,7 @@ This is a snap for [Radarr](https://radarr.video), a movie collection manager fo
 
 ## Installation
 
-**Note**: Not yet published to Snap Store
+**Note**: Not yet published to the `Snap Store`
 
 ```bash
     sudo snap install radarr
