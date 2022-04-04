@@ -1,5 +1,3 @@
-## Build
-
 The snap can be built by simply running:
 
 ```bash
